@@ -1,0 +1,29 @@
+{
+  "n_queries": 2000,
+  "concurrency": 8,
+  "mean_latency_s": 0.08512,
+  "p50_latency_s": 0.00202,
+  "p95_latency_s": 0.20028,
+  "total_cost_usd": 0.0,
+  "cost_method": "Pure CPU, no LLM and no GPU: $0 compute under the brief's pricing rule. Measured batch wall time for 2,000 queries is 21.8 s on 2 vCPUs (index build 93 s, once). See REPORT.md.",
+  "total_prompt_tokens": 0,
+  "total_completion_tokens": 0,
+  "hardware": "2 vCPU (Intel Xeon @ 2.30GHz, cloud VM), 7 GB RAM, no GPU",
+  "models_used": "none - deterministic pipeline: PyMuPDF text layer, geometric table reconstruction, rule-based question routing, Python arithmetic",
+  "external_apis_used": false,
+  "index_build_time_s": 93.3,
+  "peak_gpu_memory_gb": 0.0,
+  "peak_ram_gb": 2.8,
+  "dev_scores": {
+    "acc_overall": 0.725,
+    "abstain_f1": 1.0,
+    "irr": 0.5167,
+    "citation_recall": 0.9971,
+    "evidence_f1": 0.7509,
+    "acc_single_hop": 0.36,
+    "acc_multi_hop": 0.8455,
+    "acc_temporal": 1.0,
+    "acc_abstention": 1.0,
+    "acc_prompt_injection": 0.5167
+  }
+}
